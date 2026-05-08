@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Territa - Reciclar nunca fue tan divertido</title>
+    <link rel="stylesheet" href="index.css">
+    <script src="index.js" defer></script>
+</head>
+<body>
+    <header>
+        <div class="logo">
+            🌱 Territa
+        </div>
+        <nav class="nav-links">
+            <a href="#como-funciona">Cómo funciona</a>
+            <a href="#beneficios">Beneficios</a>
+            <a href="#comunidad">Comunidad</a>
+        </nav>
+        <button class="btn" onclick="descargarApp()">Únete a la Beta</button>
+    </header>
+
+    <section class="hero">
+        <div class="hero-text">
+           <h1>Haz que reciclar sea <span>fácil, divertido y con resultados reales</span></h1>
+            <p>Únete a la app que te ayuda a separar la basura usando la cámara de tu celular. Suma puntos al usar nuestros contenedores especiales, mantén tu racha diaria y gana recompensas por cuidar el planeta.</p>
+            <button class="btn" onclick="descargarApp()" style="font-size: 1.2rem; padding: 15px 30px;">Descargar Territa</button>
+        </div>
+        <div class="hero-image">
+            <div class="phone-mockup">
+                <img src="IMGS/pantalla.png" alt="Prototipo de Territa" class="app-screen-img">
+            </div>
+        </div>
+    </section>
+
+    <section class="mascot-section" id="mascota">
+        <div class="mascot-bg-blob"></div>
+        <div class="mascot-content">
+            <div class="mascot-intro">
+            <span class="mascot-tag">Tu compañera del planeta</span>
+            <h2>Conoce a <span class="highlight">Territa</span></h2>
+            <p>Territa no es solo una mascota — es el reflejo de tu impacto ambiental. Recicla cada día y mírala florecer. Si dejas de hacerlo... ella lo sentirá.</p>
+            </div>
+        
+            <div class="mascot-states">
+            <!-- Estado Feliz -->
+            <div class="state-card state-happy" data-state="happy">
+                <div class="state-img-wrap">
+                <img src="IMGS/planeta_feliz.png" alt="Territa feliz" class="state-img">
+                <div class="state-glow glow-happy"></div>
+                </div>
+                <div class="state-bubble bubble-happy">
+                <span class="bubble-emoji">🔥</span>
+                <p>"¡Llevas 7 días seguidos! El planeta te lo agradece."</p>
+                </div>
+                <div class="state-label">
+                <span class="state-dot dot-happy"></span>
+                Territa feliz
+                </div>
+            </div>
+        
+            <!-- Estado Triste -->
+            <div class="state-card state-sad" data-state="sad">
+                <div class="state-img-wrap">
+                <img src="IMGS/triste.png" alt="Territa triste" class="state-img">
+                <div class="state-glow glow-sad"></div>
+                </div>
+                <div class="state-bubble bubble-sad">
+                <span class="bubble-emoji">💧</span>
+                <p>"Extraña que recicles. ¡Vuelve hoy y sálvame!"</p>
+                </div>
+                <div class="state-label">
+                <span class="state-dot dot-sad"></span>
+                Territa triste
+                </div>
+            </div>
+            </div>
+        
+            <!-- Barra de racha interactiva -->
+            <div class="streak-demo">
+            <p class="streak-label">¿Cuántos días llevarías de racha?</p>
+            <div class="streak-days">
+                <div class="day-dot active" data-day="1">L</div>
+                <div class="day-dot active" data-day="2">M</div>
+                <div class="day-dot active" data-day="3">X</div>
+                <div class="day-dot active" data-day="4">J</div>
+                <div class="day-dot active" data-day="5">V</div>
+                <div class="day-dot" data-day="6">S</div>
+                <div class="day-dot" data-day="7">D</div>
+            </div>
+            <p class="streak-count"><span id="streak-number">5</span> días seguidos 🔥</p>
+            </div>
+        
+        </div>
+    </section>
+
+    <section class="features" id="como-funciona">
+        <h2>¿Cómo funciona Territa?</h2>
+        <p class="section-subtitle">Tres simples pasos para convertirte en un experto del reciclaje.</p>
+        <div class="features-grid">
+            <div class="feature-card">
+                <div class="feature-icon">📸</div>
+                <h3>1. Escanea con IA</h3>
+                <p>¿No sabes dónde va ese empaque? Solo escanea tu residuo. Nuestra IA lo identifica al instante y te dice exactamente cómo y dónde desecharlo.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">♻️</div>
+                <h3>2. Deposita y Verifica</h3>
+                <p>Encuentra contenedores inteligentes en el mapa. Estos verifican automáticamente tu depósito y te otorgan Eco-Puntos al instante.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">🎮</div>
+                <h3>3. Juega y Gana</h3>
+                <p>Cuida a tu mascota virtual "Territa", mantén rachas diarias, sube de nivel y desbloquea insignias exclusivas por tu constancia.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="features bg-light" id="beneficios">
+        <h2>Beneficios de unirte</h2>
+        <p class="section-subtitle">Más que una app, es un estilo de vida que recompensa tus buenas acciones.</p>
+        <div class="features-grid">
+            <div class="feature-card">
+                <div class="feature-icon">🌿</div>
+                <h3>Impacto Ambiental Real</h3>
+                <p>Mide tu huella ecológica. Lleva un registro exacto de los kilogramos de residuos que has reciclado y los árboles que has salvado.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">📚</div>
+                <h3>Aprende Jugando</h3>
+                <p>Participa en nuestros "Eco Quiz" diarios, lee artículos destacados sobre compostaje y conviértete en un maestro de la sustentabilidad.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">🏆</div>
+                <h3>Recompensas Premium</h3>
+                <p>Al acumular Eco-Puntos y subir de nivel (¡hasta llegar a Guardián del Planeta!), obtendrás beneficios en marcas sustentables aliadas.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="features" id="comunidad">
+        <h2>Nuestra Comunidad</h2>
+        <p class="section-subtitle">No estás solo en esto. Únete a miles de jóvenes y escuelas haciendo la diferencia.</p>
+        <div class="features-grid">
+            <div class="feature-card">
+                <div class="feature-icon">🤝</div>
+                <h3>Misiones Colectivas</h3>
+                <p>Participa en retos locales junto a otros usuarios. ¡Unámonos para misiones especiales como limpiar la Laguna del Náinari!</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">👥</div>
+                <h3>Actividad en Tiempo Real</h3>
+                <p>Inspírate viendo el impacto de tus amigos en el feed comunitario. Entérate cuando alguien alcanza el nivel de "Eco-Guerrero".</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">📣</div>
+                <h3>Comparte tus Logros</h3>
+                <p>¿Superaste tu racha de 7 días? Comparte tus medallas y progresos directamente en Instagram, TikTok o X para motivar a otros.</p>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <h2 style="margin-bottom: 20px;">Empieza tu camino hacia un mundo más verde</h2>
+        <p>© 2026 Territa. Todos los derechos reservados.</p>
+        <p style="margin-top: 10px;">Diseñado para jóvenes y estudiantes comprometidos con el planeta.</p>
+    </footer>
+
+</body>
+</html>

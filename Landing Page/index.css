@@ -1,0 +1,510 @@
+/* Variables de color basadas en el prototipo de Territa */
+:root {
+    --primary-green: #0F7A3D;
+    --light-green: #E8F5E9;
+    --dark-text: #2C3E50;
+    --gray-text: #607D8B;
+    --white: #FFFFFF;
+    --shadow: 0 4px 6px rgba(0,0,0,0.05);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+}
+
+body {
+    background-color: #FAFCFA;
+    color: var(--dark-text);
+    line-height: 1.6;
+}
+
+/* Navegación */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 5%;
+    background-color: var(--white);
+    box-shadow: var(--shadow);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: 700;
+    color: var(--primary-green);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: var(--dark-text);
+    margin-left: 20px;
+    font-weight: 500;
+    transition: color 0.3s;
+}
+
+.nav-links a:hover {
+    color: var(--primary-green);
+}
+
+.btn {
+    background-color: var(--primary-green);
+    color: var(--white);
+    padding: 10px 24px;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: transform 0.2s, background-color 0.2s;
+    border: none;
+    cursor: pointer;
+}
+
+.btn:hover {
+    background-color: #0c6331;
+    transform: translateY(-2px);
+}
+
+/* Hero Section */
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 80px 5%;
+    background: linear-gradient(to bottom, var(--light-green), var(--white));
+    min-height: 80vh;
+}
+
+.hero-text {
+    flex: 1;
+    padding-right: 50px;
+}
+
+.hero-text h1 {
+    font-size: 3.5rem;
+    line-height: 1.2;
+    margin-bottom: 20px;
+    color: var(--dark-text);
+}
+
+.hero-text h1 span {
+    color: var(--primary-green);
+}
+
+.hero-text p {
+    font-size: 1.2rem;
+    color: var(--gray-text);
+    margin-bottom: 30px;
+}
+
+
+/* Placeholder para simular la pantalla de la app */
+.app-mockup-content {
+    text-align: center;
+    padding: 20px;
+}
+
+.mascot {
+    font-size: 80px;
+    margin-bottom: 20px;
+}
+
+/* Características */
+.features {
+    padding: 80px 5%;
+    text-align: center;
+}
+
+.features h2 {
+    font-size: 2.5rem;
+    margin-bottom: 50px;
+}
+
+.features-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+}
+
+.feature-card {
+    background-color: var(--white);
+    padding: 40px 30px;
+    border-radius: 20px;
+    box-shadow: var(--shadow);
+    transition: transform 0.3s;
+}
+
+.feature-card:hover {
+    transform: translateY(-10px);
+}
+
+.feature-icon {
+    font-size: 3rem;
+    margin-bottom: 20px;
+}
+
+.feature-card h3 {
+    color: var(--primary-green);
+    margin-bottom: 15px;
+    font-size: 1.5rem;
+}
+
+/* Footer */
+footer {
+    background-color: var(--primary-green);
+    color: var(--white);
+    text-align: center;
+    padding: 40px 5%;
+}
+
+footer p {
+    opacity: 0.8;
+    font-size: 0.9rem;
+}
+
+.bg-light {
+    background-color: var(--light-green);
+    border-top: 1px solid #d0e8d5;
+    border-bottom: 1px solid #d0e8d5;
+}
+
+.section-subtitle {
+    text-align: center;
+    color: var(--gray-text);
+    margin-bottom: 40px;
+    font-size: 1.1rem;
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* Hero Image Layout */
+.hero-image {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Contenedor que simula el teléfono físico */
+.phone-mockup {
+    width: 320px; 
+    height: 650px; /* Altura realista de un smartphone */
+    background-color: #000;
+    border: 14px solid #1a1a1a; /* Marco oscuro que simula el bisel del celular */
+    border-radius: 45px;
+    box-shadow: 0 25px 50px rgba(15, 122, 61, 0.2); /* Sombra con el verde de Territa */
+    overflow: hidden; /* Corta lo que se salga del borde redondeado */
+    position: relative;
+}
+
+/* Imagen de la app dentro del teléfono */
+.app-screen-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* Llena la pantalla sin aplastar ni estirar la imagen */
+    object-position: top; /* Mantiene la imagen anclada arriba para que se vea el logo */
+    border-radius: 30px; /* Redondeo interno para encajar perfecto en el bisel */
+    display: block;
+}
+
+/* Ajustes para la vista en móviles */
+@media (max-width: 768px) {
+    .phone-mockup {
+        width: 280px;
+        height: 570px;
+        margin-top: 30px;
+    }
+}
+
+/* Responsividad */
+@media (max-width: 768px) {
+    .hero {
+        flex-direction: column;
+        text-align: center;
+        padding: 40px 5%;
+    }
+    .hero-text {
+        padding-right: 0;
+        margin-bottom: 40px;
+    }
+    .hero-text h1 {
+        font-size: 2.5rem;
+    }
+    .nav-links {
+        display: none; /* Simplificado para móvil */
+    }
+}
+
+/* === SECCIÓN MASCOTA === */
+.mascot-section {
+  position: relative;
+  padding: 100px 5%;
+  background: linear-gradient(135deg, #f0faf4 0%, #ffffff 60%, #e8f5e9 100%);
+  overflow: hidden;
+  text-align: center;
+}
+ 
+.mascot-bg-blob {
+  position: absolute;
+  width: 600px;
+  height: 600px;
+  background: radial-gradient(circle, rgba(15,122,61,0.07) 0%, transparent 70%);
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  border-radius: 50%;
+  pointer-events: none;
+}
+ 
+.mascot-content {
+  max-width: 900px;
+  margin: 0 auto;
+  position: relative;
+  z-index: 1;
+}
+ 
+.mascot-tag {
+  display: inline-block;
+  background: #e8f5e9;
+  color: #0F7A3D;
+  font-size: 0.85rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  padding: 6px 16px;
+  border-radius: 20px;
+  margin-bottom: 16px;
+  border: 1px solid #c8e6c9;
+}
+ 
+.mascot-intro h2 {
+  font-size: 2.8rem;
+  font-weight: 800;
+  color: #2C3E50;
+  margin-bottom: 16px;
+  line-height: 1.2;
+}
+ 
+.mascot-intro h2 .highlight {
+  color: #0F7A3D;
+  position: relative;
+}
+ 
+.mascot-intro h2 .highlight::after {
+  content: '';
+  position: absolute;
+  bottom: 2px;
+  left: 0;
+  width: 100%;
+  height: 4px;
+  background: #a5d6a7;
+  border-radius: 2px;
+  z-index: -1;
+}
+ 
+.mascot-intro p {
+  font-size: 1.15rem;
+  color: #607D8B;
+  max-width: 560px;
+  margin: 0 auto 60px;
+  line-height: 1.7;
+}
+ 
+/* === TARJETAS DE ESTADO === */
+.mascot-states {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  flex-wrap: wrap;
+  margin-bottom: 60px;
+}
+ 
+.state-card {
+  background: #ffffff;
+  border-radius: 28px;
+  padding: 36px 28px 28px;
+  width: 260px;
+  box-shadow: 0 8px 32px rgba(0,0,0,0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: pointer;
+  position: relative;
+  overflow: visible;
+}
+ 
+.state-card:hover {
+  transform: translateY(-12px);
+  box-shadow: 0 20px 48px rgba(0,0,0,0.12);
+}
+ 
+.state-img-wrap {
+  position: relative;
+  width: 150px;
+  height: 150px;
+  margin: 0 auto 20px;
+}
+ 
+.state-img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  position: relative;
+  z-index: 1;
+  animation: float 3s ease-in-out infinite;
+  filter: drop-shadow(0 8px 16px rgba(0,0,0,0.15));
+}
+ 
+.state-card.state-sad .state-img {
+  animation: float-sad 4s ease-in-out infinite;
+}
+ 
+@keyframes float {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-10px); }
+}
+ 
+@keyframes float-sad {
+  0%, 100% { transform: translateY(0px) rotate(-2deg); }
+  50% { transform: translateY(-6px) rotate(2deg); }
+}
+ 
+.state-glow {
+  position: absolute;
+  width: 120px;
+  height: 30px;
+  border-radius: 50%;
+  bottom: -10px;
+  left: 50%;
+  transform: translateX(-50%);
+  filter: blur(12px);
+  opacity: 0.5;
+}
+ 
+.glow-happy { background: #81c784; }
+.glow-sad { background: #90caf9; }
+ 
+.state-bubble {
+  border-radius: 16px;
+  padding: 14px 16px;
+  font-size: 0.9rem;
+  line-height: 1.5;
+  margin-bottom: 20px;
+  position: relative;
+}
+ 
+.bubble-happy {
+  background: #e8f5e9;
+  color: #2e7d32;
+  border: 1px solid #c8e6c9;
+}
+ 
+.bubble-sad {
+  background: #e3f2fd;
+  color: #1565c0;
+  border: 1px solid #bbdefb;
+}
+ 
+.bubble-emoji {
+  display: block;
+  font-size: 1.4rem;
+  margin-bottom: 6px;
+}
+ 
+.state-label {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: #607D8B;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+ 
+.state-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+}
+ 
+.dot-happy { background: #4caf50; }
+.dot-sad { background: #64b5f6; }
+ 
+/* === BARRA DE RACHA INTERACTIVA === */
+.streak-demo {
+  background: #ffffff;
+  border-radius: 24px;
+  padding: 32px 40px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.07);
+  max-width: 480px;
+  margin: 0 auto;
+  border: 1px solid #e8f5e9;
+}
+ 
+.streak-label {
+  font-size: 0.95rem;
+  color: #607D8B;
+  margin-bottom: 20px;
+  font-weight: 500;
+}
+ 
+.streak-days {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 16px;
+}
+ 
+.day-dot {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: #f5f5f5;
+  color: #bdbdbd;
+  font-size: 0.8rem;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all 0.25s ease;
+  border: 2px solid transparent;
+  user-select: none;
+}
+ 
+.day-dot.active {
+  background: #0F7A3D;
+  color: white;
+  border-color: #0c6331;
+  box-shadow: 0 4px 12px rgba(15,122,61,0.3);
+  transform: scale(1.1);
+}
+ 
+.day-dot:hover {
+  border-color: #0F7A3D;
+  transform: scale(1.15);
+}
+ 
+.streak-count {
+  font-size: 1.3rem;
+  font-weight: 800;
+  color: #0F7A3D;
+  margin-top: 4px;
+}
+ 
+/* Responsive */
+@media (max-width: 768px) {
+  .mascot-intro h2 { font-size: 2rem; }
+  .mascot-states { gap: 20px; }
+  .state-card { width: 100%; max-width: 300px; }
+  .streak-demo { padding: 24px 20px; }
+  .day-dot { width: 38px; height: 38px; }
+}
